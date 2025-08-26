@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "module": "commonjs", // Padrão para extensões VS Code
+    "target": "ES2020",   // Sintaxe moderna do JS
+    "outDir": "out",      // Onde o JS compilado será salvo
+    "rootDir": "src",     // Onde está nosso código fonte TS
+    "sourceMap": true,    // Facilita o debug
+    "strict": true,       // Ativa todas as checagens estritas de tipo (essencial!)
+    "esModuleInterop": true, // Melhora a compatibilidade com módulos CommonJS
+    "skipLibCheck": true, // Evita checar tipos de libs de terceiros
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src"], // Apenas compilar o que está na pasta src
+  "exclude": ["node_modules", ".vscode-test"]
+}

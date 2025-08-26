@@ -1,0 +1,13 @@
+{
+  "name": "devlog-vscode",
+  "version": "1.0.0",
+  "description": "DevLog is the modern developer's intelligent logbook. It runs silently in the background, transforming your coding activity into a valuable and private record of progress, without polluting the commit history of your main projects.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write \"src/**/*.ts\""
+  },
+  "author": "king",
+  "license": "ISC"
+}
